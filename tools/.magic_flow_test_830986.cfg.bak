@@ -1,0 +1,143 @@
+[snow_story]
+
+core_found=false
+core_use=""
+dining_restored=false
+cooking_charges=0
+tunnel_seen=false
+table_soup_opening_seen=false
+snowleaf_rack_claimed=false
+holiday_coins_claimed=false
+spring_story_stage=0
+spring_rest_line=0
+snowman_nose_returned=false
+side_rewards={}
+chest_lock_steps={}
+lost_items={}
+windward_stage=0
+magic_recipe_received=false
+portrait_seen=false
+route_unlocked=false
+pass_recipe_taught=false
+match_errand_stage=0
+town_lights_stage=0
+quest_items={
+"ch02_golden_recipe_page": 1,
+"ch02_magic_communicator": 1,
+"ch02_magic_research": 1,
+"ch02_repair_lamp": 1,
+"ch02_rift_manuscript": 1,
+"ch02_taotao_farewell_box": 1,
+"ch02_warming_lamp": 1,
+"ch02_wc073_manifest": 1
+}
+wall_portal_unlocked=false
+ice_castle_keys_returned=false
+
+[hero]
+
+character_voices_seen={
+"taotao_collapse": true
+}
+name="chapter2-flow-test"
+magic_progress={
+"experience": 36,
+"level": 3,
+"needed": 63,
+"pending": 0
+}
+coins=0
+
+[snow_town]
+
+curio_owned={}
+first_performance_done=false
+tips_collected=0
+encore_gifts={}
+leave_light_gift=false
+
+[cooking]
+
+journal=Array[String](["corn_tortilla", "tent_soup"])
+consumed={
+"corn": 1,
+"egg": 1
+}
+ingredients={
+"bread": 1,
+"rice": 2
+}
+dishes={
+"dish_corn_tortilla": 1,
+"dish_tent_soup": 1
+}
+guards=[]
+
+[cinematics]
+
+recipe_arrival_seen=false
+
+[journey]
+
+chapter="second"
+completed_chapters=Array[String]([])
+row=-1
+col=-1
+completed={}
+relics=Array[String]([])
+gear=Array[String](["ember_lantern"])
+second_checkpoint={}
+version=2
+
+[chapter2]
+
+flags={
+"ch02.after_choice": true,
+"ch02.area_transport": true,
+"ch02.boss_briefed": true,
+"ch02.boss_down": true,
+"ch02.console": true,
+"ch02.crash": true,
+"ch02.diary_read": true,
+"ch02.elevator_used": true,
+"ch02.energy": "stove",
+"ch02.farewell_done": true,
+"ch02.feat_first_dish": true,
+"ch02.golden_learned": true,
+"ch02.heard_camp": true,
+"ch02.heard_rift": true,
+"ch02.ing_warehouse_bread": true,
+"ch02.kitchen_record_read": true,
+"ch02.line_enemy_0_down": true,
+"ch02.line_enemy_1_down": true,
+"ch02.line_enemy_2_down": true,
+"ch02.line_enemy_3_down": true,
+"ch02.line_enemy_4_down": true,
+"ch02.line_kills": 5,
+"ch02.map_seen": true,
+"ch02.recipe_found": true,
+"ch02.recovery_checked": true,
+"ch02.rift_checked": true,
+"ch02.seen_elevator": true,
+"ch02.seen_rift": true,
+"ch02.soup_bowl": true,
+"ch02.soup_done": true,
+"ch02.soup_ingredients": "corn_egg",
+"ch02.soup_phase_saved": 4,
+"ch02.soup_saved": true,
+"ch02.station_cart_checked": true,
+"ch02.story_cooked": true,
+"ch02.tent_seen": true,
+"ch02.valve_0_closed": true,
+"ch02.valve_1_closed": true,
+"ch02.valve_2_closed": true,
+"ch02.valves_closed": 3,
+"ch02.warehouse_manifest_read": true,
+"ch02.warehouse_signature_read": true,
+"ch02.wrench_taken": true,
+"ch02_call_transport": "completed",
+"magic_communicator_unlocked": true,
+"met_taotao": true,
+"player_has_golden_fragment": true,
+"player_has_transport_record": true
+}
